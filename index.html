@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  
+  <title>Frontend Mentor | Chat app CSS illustration</title>
+</head>
+<body>
+  <main>
+    <div class="bg" aria-hidden="true">
+      <div class="bg__object bg__object--left"></div>
+      <div class="bg__object bg__object--right"></div>
+    </div>
+    
+    <section class="main-content">
+      <div class="phone">
+        <div class="phone-bg">
+          <header class="phone__hdr">
+            <button class="phone__hdr--back-arrow" aria-label="Go back">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M201.4 297.4C188.9 309.9 188.9 330.2 201.4 342.7L361.4 502.7C373.9 515.2 394.2 515.2 406.7 502.7C419.2 490.2 419.2 469.9 406.7 457.4L269.3 320L406.6 182.6C419.1 170.1 419.1 149.8 406.6 137.3C394.1 124.8 373.8 124.8 361.3 137.3L201.3 297.3z"/></svg>
+            </button>
+            <img src="./images/avatar.jpg" class="phone__hdr--profile-picture" alt="Profile picture">
+            <div class="profile-hero">
+              <p class="profile-hero__title">Samuel Green</p>
+              <p class="profile-hero__desc">Available to Walk</p>
+            </div>
+            <button class="phone__hdr--settings">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M320 208C289.1 208 264 182.9 264 152C264 121.1 289.1 96 320 96C350.9 96 376 121.1 376 152C376 182.9 350.9 208 320 208zM320 432C350.9 432 376 457.1 376 488C376 518.9 350.9 544 320 544C289.1 544 264 518.9 264 488C264 457.1 289.1 432 320 432zM376 320C376 350.9 350.9 376 320 376C289.1 376 264 350.9 264 320C264 289.1 289.1 264 320 264C350.9 264 376 289.1 376 320z"/></svg>
+            </button>
+          </header>
+          <section class="phone__content">
+            <div class="mess__left-content">
+              <div class="mess__left">That sounds great. I’d be happy with that.</div>
+              <div class="mess__left">Could you send over some pictures of your dog, please?</div>
+            </div>
+
+            <div class="mess__right-content">
+              <div class="mess__right--images"> 
+                <img src="./images/dog-image-1.jpg" alt="image of dog" class="img-dog">
+                <img src="./images/dog-image-2.jpg" alt="image of dog" class="img-dog">
+                <img src="./images/dog-image-3.jpg" alt="image of dog" class="img-dog">
+              </div>
+              <div class="mess__right">Here are a few pictures. She’s a happy girl!</div>
+              <div class="mess__right">Can you make it?</div>
+            </div>
+
+            <div class="mess__left-content">
+              <div class="mess__left">She looks so happy! The time we discussed works. How long shall I take her out for?</div>
+
+              <div class="mess__left--radio">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M528 320C528 205.1 434.9 112 320 112C205.1 112 112 205.1 112 320C112 434.9 205.1 528 320 528C434.9 528 528 434.9 528 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z"/></svg>
+                <p class="radio-text">30 minute walk</p> 
+                <p class="radio-price">$29</p>
+              </div>
+
+              <div class="mess__left--radio">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M528 320C528 205.1 434.9 112 320 112C205.1 112 112 205.1 112 320C112 434.9 205.1 528 320 528C434.9 528 528 434.9 528 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z"/></svg>
+                <p class="radio-text">1 hour walk</p> 
+                <p class="radio-price">$49</p>
+              </div>
+            </div>
+
+            <div class="mess__type-content">
+              <p class="mess__type--text">Type a message…</p>
+              <button class="mess__type--submit">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.1 297.4C451.6 309.9 451.6 330.2 439.1 342.7L279.1 502.7C266.6 515.2 246.3 515.2 233.8 502.7C221.3 490.2 221.3 469.9 233.8 457.4L371.2 320L233.9 182.6C221.4 170.1 221.4 149.8 233.9 137.3C246.4 124.8 266.7 124.8 279.2 137.3L439.2 297.3z"/></svg>
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="hero">
+        <h1 class="hero__title">Simple booking</h1>
+        <p class="hero__description">Stay in touch with our dog walkers through the chat <br>interface. This makes it easy to discuss arrangements and <br>make bookings. Once the walk has been completed you can <br>rate your walker and book again all through the chat.</p>
+
+        <p class="hero__attribution">
+          Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer" aria-label="Frontend Mentor, opens in a new tab">Frontend Mentor↗</a>. Coded by <a href="https://www.frontendmentor.io/profile/Typsion" target="_blank" rel="noopener noreferrer" aria-label="Frontend Mentor, opens in a new tab">Typsion↗</a>.
+        </p>
+      </section>
+      
+    </section>
+  </main>
+</body>
+</html>
